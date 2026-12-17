@@ -1,0 +1,14 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Scratch / temporary previews
+_slide_preview/
+Group5_flood_risk_original.ipynb
+*.tmp
+~$*.docx
+~$*.pptx
