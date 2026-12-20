@@ -1,0 +1,14 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Scratch / temporary previews
+_slide_preview/
+*_original.ipynb
+*.tmp
+~$*.docx
+~$*.pptx
